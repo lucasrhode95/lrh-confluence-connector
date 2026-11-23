@@ -1,7 +1,5 @@
 """Selected page attachment downloads into private, temporary local output folders."""
 
-from __future__ import annotations
-
 import asyncio
 import hashlib
 from pathlib import Path

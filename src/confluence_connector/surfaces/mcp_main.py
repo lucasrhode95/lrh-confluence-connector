@@ -1,7 +1,5 @@
 """MCP declarations for account-bound Confluence reads, writes and local-file outputs."""
 
-from __future__ import annotations
-
 import functools
 import logging
 import time

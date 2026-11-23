@@ -2,8 +2,6 @@
 Confluence-specific rules of requirements D3. Generic HTML rendering belongs to markdownify and is not
 re-tested here rule by rule."""
 
-from __future__ import annotations
-
 import unittest
 from pathlib import Path
 

@@ -1,7 +1,5 @@
 """Offline checks for attachment ownership, preflight and safe mutation outcomes."""
 
-from __future__ import annotations
-
 import tempfile
 import unittest
 from pathlib import Path

@@ -1,7 +1,5 @@
 """Shared error handling for account-bound service operations."""
 
-from __future__ import annotations
-
 from confluence_connector.domain.errors import AccountMismatch, AuthenticationRequired, ConnectorError
 
 

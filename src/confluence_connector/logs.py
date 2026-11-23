@@ -1,7 +1,5 @@
 """Process logging for long-running commands, with one daily-rotated file per process."""
 
-from __future__ import annotations
-
 import logging
 import logging.handlers
 import os

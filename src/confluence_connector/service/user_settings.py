@@ -1,7 +1,5 @@
 """Read and update the signed-in user's email notification settings."""
 
-from __future__ import annotations
-
 from dataclasses import dataclass
 from urllib.parse import urlsplit
 

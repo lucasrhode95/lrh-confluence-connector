@@ -1,7 +1,5 @@
 """Opaque, self-contained cursors for process-independent read pagination."""
 
-from __future__ import annotations
-
 import base64
 import binascii
 import json

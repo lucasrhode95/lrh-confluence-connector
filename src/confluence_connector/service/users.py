@@ -1,7 +1,5 @@
 """Resolve people for search filters and exact username lookups."""
 
-from __future__ import annotations
-
 from typing import Any
 
 from confluence_connector.domain.errors import InvalidRequest

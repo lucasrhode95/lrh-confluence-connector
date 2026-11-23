@@ -1,7 +1,5 @@
 """Offline checks for rich export headers and `body_file` reading."""
 
-from __future__ import annotations
-
 import tempfile
 import unittest
 from pathlib import Path

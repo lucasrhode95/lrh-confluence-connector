@@ -1,7 +1,5 @@
 """Offline checks for page move, trash, delete and restore coordination."""
 
-from __future__ import annotations
-
 import unittest
 
 from confluence_connector.domain.errors import (

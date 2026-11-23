@@ -1,7 +1,5 @@
 """Private configuration loading and atomic CQL-timezone calibration updates."""
 
-from __future__ import annotations
-
 import json
 from argparse import ArgumentParser
 from functools import lru_cache

@@ -1,7 +1,5 @@
 """Shared validation rules for page references and space keys."""
 
-from __future__ import annotations
-
 import re
 from typing import Any
 

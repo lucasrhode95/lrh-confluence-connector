@@ -1,7 +1,5 @@
 """Offline checks for CQL date conversion and minute-inclusive boundaries."""
 
-from __future__ import annotations
-
 import unittest
 
 from confluence_connector.domain.errors import InvalidRequest

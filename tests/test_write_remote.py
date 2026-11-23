@@ -1,7 +1,5 @@
 """Offline checks for write route spelling, payloads and source mappings."""
 
-from __future__ import annotations
-
 import json
 import unittest
 from unittest.mock import AsyncMock, patch

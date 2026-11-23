@@ -1,7 +1,5 @@
 """Validated page, new-page draft and label writes for one account-bound Confluence service."""
 
-from __future__ import annotations
-
 import re
 from collections.abc import Sequence
 from pathlib import Path

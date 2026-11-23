@@ -1,7 +1,5 @@
 """Offline checks for D5 rich-input conversion and active-content refusal."""
 
-from __future__ import annotations
-
 import re
 import unittest
 from pathlib import Path

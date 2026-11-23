@@ -1,7 +1,5 @@
 """Bounded asynchronous HTTP/1.1 transport for Confluence REST requests."""
 
-from __future__ import annotations
-
 import asyncio
 import json
 import logging

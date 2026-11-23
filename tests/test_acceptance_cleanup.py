@@ -1,7 +1,5 @@
 """Synthetic failure paths for disposable acceptance writes; no configured instance is used."""
 
-from __future__ import annotations
-
 import sys
 import unittest
 from pathlib import Path

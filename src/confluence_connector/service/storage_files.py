@@ -6,8 +6,6 @@ the connector's own provenance record, so its `Page ID:` and `Version:` lines ar
 file's page identity; nothing else in the file is interpreted.
 """
 
-from __future__ import annotations
-
 import re
 from collections.abc import Sequence
 from dataclasses import dataclass

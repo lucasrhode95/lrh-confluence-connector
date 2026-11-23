@@ -1,7 +1,5 @@
 """Same-instance URL checks shared by source mapping and remote route handling."""
 
-from __future__ import annotations
-
 from typing import Any
 from urllib.parse import urljoin, urlsplit, urlunsplit
 

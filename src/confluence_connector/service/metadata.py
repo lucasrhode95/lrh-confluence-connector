@@ -1,7 +1,5 @@
 """Batch page metadata, including the complete retained version list when available."""
 
-from __future__ import annotations
-
 import asyncio
 
 from confluence_connector.domain.errors import (

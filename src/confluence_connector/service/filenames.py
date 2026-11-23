@@ -1,7 +1,5 @@
 """Shared cross-platform filename cleanup for downloaded attachments and exports."""
 
-from __future__ import annotations
-
 import re
 
 MAX_FILENAME_COMPONENT_UNITS = 240

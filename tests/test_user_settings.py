@@ -1,7 +1,5 @@
 """Synthetic checks for account email notification settings."""
 
-from __future__ import annotations
-
 import unittest
 
 from confluence_connector.domain.errors import InvalidRequest, Upstream
