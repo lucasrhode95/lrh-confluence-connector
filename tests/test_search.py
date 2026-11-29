@@ -1,7 +1,5 @@
 """Offline tests for literal CQL search, title-source merging and opaque cursors."""
 
-from __future__ import annotations
-
 import unittest
 
 from confluence_connector.domain.errors import (

@@ -1,7 +1,5 @@
 """Encrypted, cross-process-safe storage for one Confluence PAT and its account name."""
 
-from __future__ import annotations
-
 import json
 from dataclasses import dataclass, field
 from pathlib import Path

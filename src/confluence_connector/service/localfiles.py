@@ -8,8 +8,6 @@ is doing it. An expired file is renamed to a private name before it is deleted, 
 one whose age was checked. A file held open elsewhere is kept.
 """
 
-from __future__ import annotations
-
 import contextlib
 import os
 import sys

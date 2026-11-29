@@ -1,7 +1,5 @@
 """Read and manage footer and inline comments on current pages."""
 
-from __future__ import annotations
-
 from confluence_connector.domain.errors import Conflict, ConnectorError, InvalidRequest
 from confluence_connector.domain.models import (
     CommentDeletionResult,

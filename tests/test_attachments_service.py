@@ -1,7 +1,5 @@
 """Offline checks for selected attachment downloads and collision-safe local paths."""
 
-from __future__ import annotations
-
 from pathlib import Path
 import tempfile
 import unittest

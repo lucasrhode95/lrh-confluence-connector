@@ -7,8 +7,6 @@ mentions with text markers, and markdownify converts the remaining HTML. Referen
 source. Generic HTML rendering follows the library; see requirements D3 for the accepted limitations.
 """
 
-from __future__ import annotations
-
 import re
 import uuid
 from dataclasses import dataclass

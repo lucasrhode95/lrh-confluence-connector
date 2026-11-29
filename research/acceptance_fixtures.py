@@ -1,7 +1,5 @@
 """Synthetic fixture names and bodies shared by the explicit live setup and offline checks."""
 
-from __future__ import annotations
-
 import base64
 import re
 import secrets

@@ -1,7 +1,5 @@
 """Synthetic checks for comment ownership, versioning and destructive confirmation."""
 
-from __future__ import annotations
-
 import unittest
 from unittest.mock import AsyncMock
 

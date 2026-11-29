@@ -1,7 +1,5 @@
 """Bounded page reads, parse-scope handling and process-independent block continuation."""
 
-from __future__ import annotations
-
 import asyncio
 from dataclasses import dataclass
 from datetime import datetime, timezone

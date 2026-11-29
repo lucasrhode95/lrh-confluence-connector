@@ -1,7 +1,5 @@
 """Full-page exports into timestamped local files and flat ZIP archives."""
 
-from __future__ import annotations
-
 import asyncio
 import hashlib
 import html

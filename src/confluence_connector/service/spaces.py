@@ -1,7 +1,5 @@
 """Visible-space capability."""
 
-from __future__ import annotations
-
 from confluence_connector.domain.models import SpaceList
 from confluence_connector.remote.confluence import ConfluenceApi
 

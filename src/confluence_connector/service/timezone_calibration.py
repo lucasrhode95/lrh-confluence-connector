@@ -1,7 +1,5 @@
 """Measure CQL's effective local offset from a page's known UTC modification instant."""
 
-from __future__ import annotations
-
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 

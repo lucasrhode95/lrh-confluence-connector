@@ -1,7 +1,5 @@
 """Documented Confluence REST routes and mapping into domain models."""
 
-from __future__ import annotations
-
 import asyncio
 import html
 from collections.abc import Awaitable, Callable, Mapping

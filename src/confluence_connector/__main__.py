@@ -1,7 +1,5 @@
 """CLI for encrypted Confluence authentication, status and stdio MCP."""
 
-from __future__ import annotations
-
 import argparse
 import asyncio
 import getpass

@@ -1,7 +1,5 @@
 """Typed, compact results returned through MCP and the command-line status surface."""
 
-from __future__ import annotations
-
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field

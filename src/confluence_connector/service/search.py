@@ -1,7 +1,5 @@
 """Validated content search, query construction and stateless result paging."""
 
-from __future__ import annotations
-
 import unicodedata
 from typing import Any
 

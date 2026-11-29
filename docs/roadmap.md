@@ -2,8 +2,12 @@
 
 Pending implementation, decisions and live verification only. Requirements own behavior; architecture
 owns design; research holds dated integration evidence. Finished work lives in Git/PR history.
-Snapshot **2026-10-31**. Offline checks: 401 tests (400 pass, one platform skip), compilation, pyflakes and
+Snapshot **2026-11-23**. Offline checks: 401 tests (400 pass, one platform skip), compilation, pyflakes and
 probe CLI help.
+
+## Implementation
+
+None open.
 
 ## Decisions
 

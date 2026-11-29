@@ -1,7 +1,5 @@
 """Offline export layout and partial-failure checks using synthetic pages and files."""
 
-from __future__ import annotations
-
 import tempfile
 import os
 import stat

@@ -1,7 +1,5 @@
 """Synthetic deployment settings for offline connector tests."""
 
-from __future__ import annotations
-
 
 def settings() -> dict[str, object]:
     return {

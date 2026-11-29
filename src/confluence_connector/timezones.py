@@ -1,7 +1,5 @@
 """Validated timezone names and minute-offset formatting used by CQL date filters."""
 
-from __future__ import annotations
-
 from datetime import datetime, timedelta, tzinfo, timezone
 import re
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError

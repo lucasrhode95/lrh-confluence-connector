@@ -1,7 +1,5 @@
 """Offline page-read budgets, parse scope, typed references and version-pinned cursors."""
 
-from __future__ import annotations
-
 import asyncio
 import unittest
 from unittest.mock import patch

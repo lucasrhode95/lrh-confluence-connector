@@ -1,7 +1,5 @@
 """Resolve a validated page placement to current Confluence page IDs."""
 
-from __future__ import annotations
-
 from collections.abc import Awaitable, Callable
 from typing import Literal
 

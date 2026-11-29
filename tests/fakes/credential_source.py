@@ -1,7 +1,5 @@
 """Fake current-credential source with no filesystem or keychain access."""
 
-from __future__ import annotations
-
 from confluence_connector.auth.store import StoredCredential
 
 

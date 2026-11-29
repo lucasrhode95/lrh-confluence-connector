@@ -1,7 +1,5 @@
 """In-memory encrypted-persistence fake for local token-store tests."""
 
-from __future__ import annotations
-
 from msal_extensions.persistence import PersistenceNotFound
 
 

@@ -1,7 +1,5 @@
 """Create or refresh one synthetic acceptance fixture tree after an explicit operator opt-in."""
 
-from __future__ import annotations
-
 import argparse
 import asyncio
 import re

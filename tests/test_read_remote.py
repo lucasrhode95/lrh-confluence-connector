@@ -1,7 +1,5 @@
 """Offline checks for the task-two Confluence routes and source-field mappings."""
 
-from __future__ import annotations
-
 import unittest
 from unittest.mock import patch
 import httpx

@@ -1,7 +1,5 @@
 """Convert safe rich or plain-text input into Confluence storage markup."""
 
-from __future__ import annotations
-
 import json
 import re
 import xml.etree.ElementTree as ET

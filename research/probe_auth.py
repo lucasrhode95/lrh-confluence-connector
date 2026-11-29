@@ -4,8 +4,6 @@ Run one authentication mode per invocation. Secrets are prompted with getpass,
 never accepted as command-line arguments, and never printed or saved.
 """
 
-from __future__ import annotations
-
 import argparse
 import copy
 import getpass

@@ -1,7 +1,5 @@
 """Normalize date scope values and format CQL-compatible minute boundaries."""
 
-from __future__ import annotations
-
 from datetime import date, datetime, timedelta, timezone, tzinfo
 from typing import Literal
 

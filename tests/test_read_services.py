@@ -1,7 +1,5 @@
 """Offline tests for user lookup, ordered trees and batched metadata services."""
 
-from __future__ import annotations
-
 import asyncio
 import unittest
 from unittest.mock import patch

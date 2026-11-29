@@ -1,7 +1,5 @@
 """Offline checks for process composition, CLI behavior and MCP tool registration."""
 
-from __future__ import annotations
-
 import io
 import unittest
 from contextlib import redirect_stderr, redirect_stdout

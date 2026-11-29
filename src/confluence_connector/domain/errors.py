@@ -1,7 +1,5 @@
 """Errors translated at the CLI and MCP boundaries."""
 
-from __future__ import annotations
-
 
 class ConnectorError(Exception):
     """Base for expected connector failures that are safe to show to the caller."""

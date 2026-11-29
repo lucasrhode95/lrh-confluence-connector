@@ -1,7 +1,5 @@
 """Synthetic settings and research-probe configuration checks; no live network is used."""
 
-from __future__ import annotations
-
 import argparse
 import json
 import os

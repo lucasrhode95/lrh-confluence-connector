@@ -1,7 +1,5 @@
 """Synthetic integration regressions for the whole-project correctness review."""
 
-from __future__ import annotations
-
 import re
 import sys
 import unittest

@@ -1,7 +1,5 @@
 """Offline tests for Confluence HTTP policy, mappings and page URL resolution."""
 
-from __future__ import annotations
-
 import gzip
 import unittest
 from collections.abc import AsyncIterator, Callable
